@@ -178,3 +178,13 @@ h2 { font-size: clamp(32px,4vw,46px); letter-spacing:-.035em; }
 .contact-email a:hover {
   color: #8ed7d1;
 }
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.whatsapp-btn i {
+  font-size: 18px;
+}
