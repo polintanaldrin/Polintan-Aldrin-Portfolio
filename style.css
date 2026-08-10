@@ -161,3 +161,20 @@ h2 { font-size: clamp(32px,4vw,46px); letter-spacing:-.035em; }
   .cta-actions .btn { width:100%; }
   .footer-inner { flex-direction:column; align-items:flex-start; }
 }
+
+.contact-email {
+  color: #b9cbd0;
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+.contact-email a {
+  color: white;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-email a:hover {
+  color: #8ed7d1;
+}
