@@ -188,3 +188,39 @@ h2 { font-size: clamp(32px,4vw,46px); letter-spacing:-.035em; }
 .whatsapp-btn i {
   font-size: 18px;
 }
+
+/* WhatsApp contact button */
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+
+.whatsapp-btn i {
+  font-size: 18px;
+}
+
+
+/* Messenger browser notice */
+
+.messenger-notice {
+  margin-top: 14px;
+  max-width: 420px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #dbe7e9;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.messenger-notice strong {
+  color: #ffffff;
+}
+
+.messenger-notice p {
+  margin: 5px 0 0;
+}
